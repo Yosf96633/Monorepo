@@ -1,0 +1,10 @@
+{
+  "name": "shared-config",
+  "version": "1.0.0",
+  "main": "index.js",
+  "files": ["eslint.js", "tsconfig.json"],
+  "devDependencies": {
+    "eslint": "^9.18.0",
+    "typescript": "^5.7.2"
+  }
+}
